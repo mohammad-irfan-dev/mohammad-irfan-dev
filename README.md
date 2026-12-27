@@ -18,7 +18,16 @@ I build web applications that connect responsive user experiences with reliable 
 | Data | MongoDB, Mongoose, Redis |
 | Cloud & DevOps | AWS S3, Docker, GitHub Actions, CI/CD |
 
-## Selected work
+## Public projects
+
+Explore my source code and project documentation:
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Aura Physio & Rehab](https://github.com/mohammad-irfan-dev/aura-physio-rehab) | 17-page responsive frontend, interactive components, HTML5, CSS3 and vanilla JavaScript |
+| [Developer Portfolio](https://github.com/mohammad-irfan-dev/Portfolio) | React, Vite, Tailwind CSS, Framer Motion and a responsive project showcase |
+
+## Professional and client work
 
 ### [Multiverse / InventoryVerse](https://inventoryverse.com/)
 **Multi-tenant ERP and business management platform · Company project**
