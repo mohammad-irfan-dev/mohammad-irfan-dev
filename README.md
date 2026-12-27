@@ -1,12 +1,51 @@
-- 👋 Hi, I’m @Fainzan2404
-- 👀 I’m interested in programming
-- 🌱 I’m currently learning mearn stack developer
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Mohammad Irfan
 
-<!---
-Fainzan2404/Fainzan2404 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Full Stack Developer | MERN & Next.js | Multi-tenant SaaS | Real-time Applications**
+
+I build web applications that connect responsive user experiences with reliable backend systems. With 2 years of hands-on development experience, I focus on API design, data consistency, secure access, and performance-conscious engineering.
+
+[LinkedIn](https://www.linkedin.com/in/mohammad-irfan-freelancer-fullstack/) · Jaipur, India
+
+---
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, HTML, CSS |
+| Frontend | React, Next.js, Redux Toolkit, TanStack Query, Tailwind CSS |
+| Backend | Node.js, Express, REST APIs, Socket.IO |
+| Data | MongoDB, Mongoose, Redis |
+| Cloud & DevOps | AWS S3, Docker, GitHub Actions, CI/CD |
+
+## Selected work
+
+### [Multiverse / InventoryVerse](https://inventoryverse.com/)
+**Multi-tenant ERP and business management platform · Company project**
+
+Contributed to interconnected business workflows with a focus on tenant isolation, access control, reliable data processing, and responsive application interfaces.
+
+### [Essentium Phygen](https://essentium-phygen.vercel.app/)
+**E-commerce storefront · Company project**
+
+Developed a Next.js storefront with dynamic product pages, filtering, product previews, cart and wishlist experiences.
+
+### BrewCraft Cafe
+**Real-time restaurant management and POS · Independent client project**
+
+Built an end-to-end café management application connecting QR ordering, staff POS, kitchen workflows, inventory and live order tracking.
+
+> Company and client source code is not published here.
+
+## Engineering interests
+
+- Full-stack application architecture and reusable API integration
+- Authentication, role-based authorization and multi-tenant systems
+- Database transactions, caching, idempotency and real-time communication
+- Responsive interfaces and reliable cloud delivery
+
+## Let's connect
+
+I'm interested in full-stack development opportunities and building software that solves real business problems.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mohammad-irfan-freelancer-fullstack/)
